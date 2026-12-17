@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="img.css">
+    <script src="img.js" defer></script>
+</head>
+
+<body>
+
+    <h1>My Photo Gallery</h1>
+
+    <div id="image">Hover or focus on an image</div>
+
+    <div class="gallery">
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/10/400/250" alt="Green forest">
+            <figcaption>Forest</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/11/400/250" alt="Mountain landscape">
+            <figcaption>Mountains</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/12/400/250" alt="Rocky landscape">
+            <figcaption>Nature</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/13/400/250" alt="Beautiful scenery">
+            <figcaption>Scenery</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/14/400/250" alt="Trees and green nature">
+            <figcaption>Green Nature</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="https://picsum.photos/id/15/400/250" alt="Ocean landscape">
+            <figcaption>Ocean</figcaption>
+        </figure>
+
+    </div>
+
+</body>
+</html>
